@@ -1,0 +1,6 @@
+name: VoteThing
+version: '1.0.0'
+main: net.engineous.votething.VoteThing
+api-version: '1.21'
+load: STARTUP
+authors: [ Engineous ]
