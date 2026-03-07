@@ -60,7 +60,7 @@ public final class VoteThing extends JavaPlugin {
                                             sender.sendMessage("Gave " + player.getName() + " " + formatCredits(credits) + " for voting");
                                             return Command.SINGLE_SUCCESS;
                                         })
-                                        .then(Commands.argument("service", StringArgumentType.word())
+                                        .then(Commands.argument("service", StringArgumentType.greedyString())
                                                 .executes(ctx -> {
                                                     final Player player = ctx.getArgument("target", PlayerSelectorArgumentResolver.class).resolve(ctx.getSource()).getFirst();
                                                     final CommandSender sender = ctx.getSource().getSender();
